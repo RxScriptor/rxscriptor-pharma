@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T09:58:34+00:00",
+  "updated_at": "2026-12-09T09:54:53+00:00",
   "companies": {
     "006280": {
       "corp_code": "00129679",
@@ -8,8 +8,8 @@
       "name_en": "GC Biopharma",
       "exchange": "KOSPI",
       "file": "006280_GC_Biopharma.md",
-      "last_seen_rcept_no": "20261116001968",
-      "last_polled_at": "2026-11-17T06:46:59+00:00"
+      "last_seen_rcept_no": "20261209800655",
+      "last_polled_at": "2026-12-09T09:54:52+00:00"
     },
     "128940": {
       "corp_code": "00828497",
