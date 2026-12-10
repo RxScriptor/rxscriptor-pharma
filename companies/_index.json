@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:54:53+00:00",
+  "updated_at": "2026-12-10T13:13:40+00:00",
   "companies": {
     "006280": {
       "corp_code": "00129679",
@@ -26,8 +26,8 @@
       "name_en": "Yuhan",
       "exchange": "KOSPI",
       "file": "000100_Yuhan.md",
-      "last_seen_rcept_no": "20261120800691",
-      "last_polled_at": "2026-11-21T05:49:03+00:00"
+      "last_seen_rcept_no": "20261210800581",
+      "last_polled_at": "2026-12-10T13:13:39+00:00"
     },
     "326030": {
       "corp_code": "00878696",
