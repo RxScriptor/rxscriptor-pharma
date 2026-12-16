@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T18:31:40+00:00",
+  "updated_at": "2026-12-16T11:09:51+00:00",
   "companies": {
     "006280": {
       "corp_code": "00129679",
@@ -8,8 +8,8 @@
       "name_en": "GC Biopharma",
       "exchange": "KOSPI",
       "file": "006280_GC_Biopharma.md",
-      "last_seen_rcept_no": "20261209800655",
-      "last_polled_at": "2026-12-09T09:54:52+00:00"
+      "last_seen_rcept_no": "20261216801186",
+      "last_polled_at": "2026-12-16T11:08:13+00:00"
     },
     "128940": {
       "corp_code": "00828497",
@@ -17,8 +17,8 @@
       "name_en": "Hanmi Pharmaceutical",
       "exchange": "KOSPI",
       "file": "128940_Hanmi.md",
-      "last_seen_rcept_no": "20261116802492",
-      "last_polled_at": "2026-11-17T06:47:25+00:00"
+      "last_seen_rcept_no": "20261216801629",
+      "last_polled_at": "2026-12-16T11:09:01+00:00"
     },
     "000100": {
       "corp_code": "00145109",
@@ -35,8 +35,8 @@
       "name_en": "SK Biopharmaceuticals",
       "exchange": "KOSPI",
       "file": "326030_SK_Biopharm.md",
-      "last_seen_rcept_no": "20261203000463",
-      "last_polled_at": "2026-12-03T23:56:53+00:00"
+      "last_seen_rcept_no": "20261216800240",
+      "last_polled_at": "2026-12-16T11:09:20+00:00"
     },
     "068270": {
       "corp_code": "00413046",
@@ -53,8 +53,8 @@
       "name_en": "Chong Kun Dang Pharmaceutical",
       "exchange": "KOSPI",
       "file": "185750_Chong_Kun_Dang.md",
-      "last_seen_rcept_no": "20261211801260",
-      "last_polled_at": "2026-12-11T13:52:28+00:00"
+      "last_seen_rcept_no": "20261216000389",
+      "last_polled_at": "2026-12-16T11:09:51+00:00"
     }
   }
 }
