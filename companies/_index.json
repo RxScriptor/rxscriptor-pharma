@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T11:09:51+00:00",
+  "updated_at": "2026-12-17T04:48:45+00:00",
   "companies": {
     "006280": {
       "corp_code": "00129679",
@@ -35,8 +35,8 @@
       "name_en": "SK Biopharmaceuticals",
       "exchange": "KOSPI",
       "file": "326030_SK_Biopharm.md",
-      "last_seen_rcept_no": "20261216800240",
-      "last_polled_at": "2026-12-16T11:09:20+00:00"
+      "last_seen_rcept_no": "20261217000232",
+      "last_polled_at": "2026-12-17T04:48:45+00:00"
     },
     "068270": {
       "corp_code": "00413046",
